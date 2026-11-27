@@ -1,7 +1,10 @@
 
 import json
+from pathlib import Path
 
-with open("dados/equipamentos.json", "r", encoding="utf-8") as arquivo:
+CAMINHO_JSON = Path(__file__).resolve().parent / "dados" / "equipamentos.json"
+
+with open(CAMINHO_JSON, "r", encoding="utf-8") as arquivo:
     equipamentos = json.load(arquivo)
 
 print("Total de equipamentos:", len(equipamentos))

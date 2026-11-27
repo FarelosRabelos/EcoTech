@@ -4,6 +4,8 @@ O **EcoTech** é um sistema desenvolvido em Python para auxiliar no gerenciament
 
 O projeto foi idealizado como parte da disciplina **Projeto Integrador — Laboratório de Programação**, do curso de Engenharia de Software da Universidade Santo Amaro (UNISA).
 
+[Relatório acadêmico em PDF](docs/Relatorio_EcoTech.pdf) · [Documento editável](docs/Relatorio_EcoTech.docx)
+
 ## Objetivo
 
 Desenvolver uma aplicação administrativa que facilite o controle de resíduos eletrônicos, substituindo registros manuais por um sistema organizado, com armazenamento persistente e ferramentas de consulta.
@@ -69,7 +71,7 @@ EcoTech/
 - `main.py`: menu principal e navegação.
 - `equipamentos.py`: cadastro, atualização e gerenciamento dos equipamentos.
 - `buscas.py`: pesquisa de equipamentos por código.
-- `relatorios.py`: módulo reservado para geração de relatórios.
+- `relatorios.py`: geração de relatórios por status e destinação.
 - `dados/equipamentos.json`: base de registros dos equipamentos.
 
 ## Como executar
@@ -108,12 +110,13 @@ O menu principal será apresentado no terminal.
 2 - Listar Equipamentos cadastrados
 3 - Pesquisar Equipamentos cadastrados
 4 - Atualizar Equipamentos cadastrados
-5 - Registrar Destinação
-6 - Visualizar Relatórios
+5 - Atualizar Status
+6 - Registrar Destinação
+7 - Visualizar Relatórios
 0 - Sair do sistema
 ```
 
-Algumas funcionalidades podem estar em desenvolvimento, conforme a versão do projeto.
+No Windows, também é possível executar `py main.py`. No VS Code, abra a pasta EcoTech, selecione `main.py` e clique em **Executar Arquivo do Python**.
 
 ## Estrutura dos registros
 
@@ -151,8 +154,6 @@ Durante o desenvolvimento do EcoTech são trabalhados:
 
 ## Melhorias planejadas
 
-- [ ] Concluir e validar os menus de status e destinação.
-- [ ] Implementar relatórios estatísticos.
 - [ ] Desenvolver busca binária.
 - [ ] Implementar árvore binária de busca.
 - [ ] Comparar o desempenho dos algoritmos com diferentes volumes de registros.
@@ -169,7 +170,7 @@ Os dados iniciais de equipamentos são fictícios e utilizados exclusivamente pa
 
 ## Autor
 
-**Fabrício Paz**
+**Fabrício de Sousa Paz**
 
 Engenharia de Software — Universidade Santo Amaro (UNISA)
 
